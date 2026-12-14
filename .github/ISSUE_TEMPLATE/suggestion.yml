@@ -1,0 +1,42 @@
+name: Suggestion
+description: Suggest a feature or improvement
+title: "[Suggestion]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: Please search existing issues before submitting a suggestion.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this suggestion has not already been submitted.
+          required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Clearly describe the suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this solve or improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed solution
+      description: Describe how the suggestion should work.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add references, screenshots, or other relevant details.
